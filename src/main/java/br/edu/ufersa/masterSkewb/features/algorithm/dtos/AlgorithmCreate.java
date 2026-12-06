@@ -1,6 +1,9 @@
 package br.edu.ufersa.masterSkewb.features.algorithm.dtos;
 
 import br.edu.ufersa.masterSkewb.features.valueObjects.Moves;
+import jakarta.validation.Valid;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
 
-public record AlgorithmCreate(long userId, long caseId, Moves moves) {
+public record AlgorithmCreate(@NotNull @Valid Moves moves) {
 }
